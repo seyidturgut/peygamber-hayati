@@ -1,0 +1,298 @@
+{
+    "metadata": {
+        "title": "Das Leben des Propheten Muhammad ﷺ",
+        "description": "Entdecken Sie das Leben des Propheten Muhammad ﷺ - ein filmisches und interaktives Erlebnis"
+    },
+    "navigation": {
+        "home": "Startseite",
+        "journey": "Reise",
+        "map": "Karte",
+        "scenes": "Szenen",
+        "hadith": "Hadithe",
+        "values": "Werte",
+        "kids": "Kinder",
+        "about": "Über uns",
+        "contact": "Kontakt"
+    },
+    "home": {
+        "hero": {
+            "title": "Sira",
+            "subtitle": "Das Leben des Propheten Muhammad ﷺ",
+            "description": "Entdecken Sie das gesegnete Leben des Propheten. Von Mekka nach Medina, von der ersten Offenbarung bis zur Abschiedspredigt, begeben Sie sich auf diese heilige Reise.",
+            "cta": "Reise Beginnen"
+        },
+        "sections": {
+            "journey": {
+                "title": "Zeitleiste",
+                "description": "Entdecken Sie die wichtigsten Meilensteine seines Lebens"
+            },
+            "map": {
+                "title": "Heilige Stätten",
+                "description": "Mekka, Medina und wichtige Orte"
+            },
+            "values": {
+                "title": "Moral und Werte",
+                "description": "Lehren aus seinem vorbildlichen Charakter"
+            }
+        }
+    },
+    "journey": {
+        "metadata": {
+            "title": "Sira-Reise - Das Leben des Propheten Muhammad ﷺ",
+            "description": "Entdecken Sie alle Perioden des gesegneten Lebens des Propheten Muhammad ﷺ von der Geburt bis zum Abschied."
+        },
+        "hero": {
+            "title": "Sira-Reise",
+            "subtitle": "Das Gesegnete Leben der Barmherzigkeit für alle Welten",
+            "scrollHint": "Scrollen Sie, um die Reise zu beginnen"
+        },
+        "actions": {
+            "readMore": "Mehr Lesen",
+            "relatedHadith": "Verwandte Hadithe",
+            "relatedVerses": "Verwandte Verse"
+        },
+        "timelineNav": {
+            "title": "Perioden"
+        },
+        "stages": {
+            "birth": {
+                "id": "birth",
+                "year": "570",
+                "title": "Geburt und Frühe Kindheit",
+                "period": "Jahr des Elefanten - 576",
+                "summary": "Prophet Muhammad ﷺ wurde im Jahr des Elefanten (570 n. Chr.) in Mekka geboren, in der 12. Nacht des Rabī' al-Awwal. Ein Licht erfüllte den Raum bei seiner Geburt. Sein Vater Abdullah war vor seiner Geburt verstorben. Die Jahre, die er mit seiner Amme Halimah in der Wüste verbrachte, halfen dabei, seine reine Natur zu bewahren.",
+                "wisdomHighlights": [
+                    "Als Waise geboren zu werden, ließ ihn alle Zustände der Menschen verstehen",
+                    "Das Wüstenleben legte die Grundlagen für einen einfachen und reinen Lebensstil",
+                    "Die von Halimah bezeugten Segnungen waren die ersten Zeichen seiner gesegneten Natur"
+                ],
+                "modernTakeaways": [
+                    "Ein Leben, das mit Herausforderungen beginnt, kann große Erfolge ankündigen",
+                    "In der Kindheit erworbene Werte leiten uns durchs ganze Leben",
+                    "Das Leben in der Nähe der Natur reinigt die Seele"
+                ],
+                "backgroundVariant": "night"
+            },
+            "youth": {
+                "id": "youth",
+                "year": "595",
+                "title": "Jugend und der Titel 'Al-Amin'",
+                "period": "576 - 610",
+                "summary": "Prophet Muhammad ﷺ war während seiner Jugend als Händler für seine Ehrlichkeit und Vertrauenswürdigkeit bekannt. Die Makkaner gaben ihm den Titel 'Al-Amin' (Der Vertrauenswürdige). Er löste weise den Streit um den Schwarzen Stein während des Wiederaufbaus der Ka'bah.",
+                "wisdomHighlights": [
+                    "Ehrlichkeit und Vertrauenswürdigkeit sind das größte Kapital",
+                    "Ethik im Geschäftsleben ist der Schlüssel zum Erfolg",
+                    "Vermittlung und Weisheit sichern den sozialen Frieden"
+                ],
+                "modernTakeaways": [
+                    "Ehrlichkeit im Geschäft bringt dauerhaften Erfolg",
+                    "Vertrauen aufzubauen braucht Zeit, kann aber in einem Augenblick verloren gehen",
+                    "Suchen Sie Win-Win-Lösungen bei der Konfliktlösung"
+                ],
+                "backgroundVariant": "desert"
+            },
+            "revelation": {
+                "id": "revelation",
+                "year": "610",
+                "title": "Erste Offenbarung in Hira",
+                "period": "610",
+                "summary": "Im Alter von vierzig Jahren, während er in der Höhle von Hira in Kontemplation und Anbetung versunken war, brachte der Engel Jibrîl (Gabriel) dem Propheten ﷺ die erste Offenbarung. Dieser gesegnete Moment, beginnend mit dem Befehl 'Lies!', war ein Wendepunkt in der Menschheitsgeschichte.",
+                "wisdomHighlights": [
+                    "Kontemplation und Einsamkeit bereiten das Herz auf die Wahrheit vor",
+                    "Wissen ist das erste Gebot des Islam",
+                    "Familie und enge Vertraute sind die ersten Unterstützer der Sache"
+                ],
+                "modernTakeaways": [
+                    "Momente der Stille und Reflexion sind die Zeit, in der große Ideen geboren werden",
+                    "Lesen und Lernen sollte eine lebenslange Reise sein",
+                    "Wir sollten unsere Werte zuerst mit unserer Familie teilen"
+                ],
+                "backgroundVariant": "night"
+            },
+            "makkahDawah": {
+                "id": "makkahDawah",
+                "year": "613",
+                "title": "Mekkanische Verkündungsperiode",
+                "period": "610 - 622",
+                "summary": "Nach drei Jahren geheimer Einladung begann die öffentliche Verkündigung. Die Führer Mekkas widersetzten sich diesem Ruf heftig. Muslime wurden boykottiert und gefoltert. Frühe Muslime wie Bilal al-Habashi und Ammar ibn Yasir ertrugen große Entbehrungen.",
+                "wisdomHighlights": [
+                    "Geduld auf dem Weg der Wahrheit ist der Schlüssel zum Sieg",
+                    "Unterdrückung zu widerstehen, ohne mit Gewalt zu antworten, ist Größe",
+                    "Selbst in den schwierigsten Zeiten die Hoffnung nicht zu verlieren, ist eine Anforderung des Glaubens"
+                ],
+                "modernTakeaways": [
+                    "Wir müssen auf Schwierigkeiten auf dem Weg vorbereitet sein, den wir für richtig halten",
+                    "Charakterstark gegen sozialen Druck zu stehen ist wichtig",
+                    "Momente, die wie Misserfolge erscheinen, können zur Öffnung neuer Türen führen"
+                ],
+                "backgroundVariant": "desert"
+            },
+            "hijrahPrep": {
+                "id": "hijrahPrep",
+                "year": "621",
+                "title": "Vorbereitungen für die Hidschra",
+                "period": "621 - 622",
+                "summary": "Durch die Aqaba-Eide luden die Muslime von Medina den Propheten ﷺ in ihre Stadt ein. Als das Leben in Mekka unerträglich wurde, begannen die Gefährten in Gruppen nach Medina auszuwandern.",
+                "wisdomHighlights": [
+                    "Strategische Planung ist die Hälfte des Erfolgs",
+                    "Den richtigen Schritt zur richtigen Zeit zu tun ist wichtig",
+                    "Opfer ist für neue Anfänge erforderlich"
+                ],
+                "modernTakeaways": [
+                    "Große Ziele erfordern detaillierte Planung",
+                    "Manchmal ist es notwendig, unseren Ort zu verlassen, um voranzukommen",
+                    "Anpassungsfähigkeit an Veränderungen ist ein wichtiges Element des Erfolgs"
+                ],
+                "backgroundVariant": "night"
+            },
+            "hijrah": {
+                "id": "hijrah",
+                "year": "622",
+                "title": "Die Reise der Hidschra",
+                "period": "622",
+                "summary": "Nachdem sie sich drei Tage mit Abu Bakr in der Höhle von Thawr versteckt hatten, machten sie sich auf den Weg nach Medina. Der Vers 'Sei nicht traurig, Allah ist mit uns' wurde während dieser Reise offenbart. Die erste Moschee wurde in Quba gebaut. Sie wurden mit großer Freude bei ihrer Ankunft in Medina empfangen.",
+                "wisdomHighlights": [
+                    "Vertrauen auf Allah ist die größte Kraftquelle",
+                    "Freundschaft und Loyalität zeigen sich in den schwierigsten Zeiten",
+                    "Jedes Ende ist ein Vorbote eines neuen Anfangs"
+                ],
+                "modernTakeaways": [
+                    "Wir sollten Freunde schätzen, die in schwierigen Zeiten zu uns stehen",
+                    "Allah zu vertrauen bedeutet nicht, nicht unser Bestes zu geben",
+                    "Migration und Veränderung öffnen die Tür zu neuen Möglichkeiten"
+                ],
+                "backgroundVariant": "desert"
+            },
+            "madinah": {
+                "id": "madinah",
+                "year": "623",
+                "title": "Die Medinensische Periode",
+                "period": "622 - 632",
+                "summary": "Der islamische Staat wurde in Medina gegründet. Die Muhajirun und Ansar wurden zu Brüdern erklärt. Die Prophetenmoschee (Masjid an-Nabawi) wurde gebaut. Die Verfassung von Medina schuf einen Gesellschaftsvertrag zwischen verschiedenen Religionen und Stämmen.",
+                "wisdomHighlights": [
+                    "Brüderlichkeit ist eine Herzensbindung jenseits von Blutsbanden",
+                    "Vielfalt ist Reichtum und die Kunst des Zusammenlebens muss erlernt werden",
+                    "Institutionalisierung ist das Fundament der Beständigkeit"
+                ],
+                "modernTakeaways": [
+                    "Soziale Solidarität ist das Fundament starker Gesellschaften",
+                    "Respekt für verschiedene Überzeugungen ist die Garantie für Frieden",
+                    "Die Vereinigung um gemeinsame Werte ist der Schlüssel zum Erfolg"
+                ],
+                "backgroundVariant": "medina"
+            },
+            "battles": {
+                "id": "battles",
+                "year": "624",
+                "title": "Wichtige Schlachten",
+                "period": "624 - 627",
+                "summary": "In der Schlacht von Badr besiegte eine islamische Armee von 313 Mann die Quraysh-Armee von 1.000 Mann. Der vorübergehende Rückschlag bei Uhud lehrte die Bedeutung von Geduld und Gehorsam. Bei der Schlacht am Graben wurde eine Verteidigungsstrategie angewandt.",
+                "wisdomHighlights": [
+                    "Kleine Zahlen mit starkem Glauben siegen immer",
+                    "Misserfolge sind die größten Lehrer",
+                    "Strategie und Beratung sind die Schlüssel zum Sieg"
+                ],
+                "modernTakeaways": [
+                    "Zahlenmäßige Unterlegenheit kann durch moralische Überlegenheit überwunden werden",
+                    "Aus Fehlern zu lernen verhindert ihre Wiederholung",
+                    "Teamarbeit und Beratung führen zu richtigen Entscheidungen"
+                ],
+                "backgroundVariant": "golden"
+            },
+            "farewell": {
+                "id": "farewell",
+                "year": "632",
+                "title": "Abschiedspilgerfahrt und Predigt",
+                "period": "632",
+                "summary": "Im 10. Jahr nach der Hidschra vollzog der Prophet ﷺ die Hadsch mit über 100.000 Muslimen und hielt die historische Abschiedspredigt in Arafat. Universelle Prinzipien wie Menschenrechte, Frauenrechte und Rassengleichheit wurden verkündet.",
+                "wisdomHighlights": [
+                    "Alle Menschen sind gleich; Überlegenheit liegt nur in der Frömmigkeit",
+                    "Behandelt die Frauen gut; sie sind euch anvertraut",
+                    "Ich hinterlasse euch zwei Dinge: das Buch und die Sunna"
+                ],
+                "modernTakeaways": [
+                    "Menschenrechte sind grundlegende Lehren der Religion",
+                    "Im Islam gibt es keine Diskriminierung nach Rasse, Sprache oder Hautfarbe",
+                    "Jedes Ende lebt durch die an neue Generationen weitergegebenen Werte weiter"
+                ],
+                "backgroundVariant": "golden"
+            }
+        }
+    },
+    "map": {
+        "metadata": {
+            "title": "Sira-Karte - Heilige Orte im Leben des Propheten Muhammad ﷺ",
+            "description": "Entdecken Sie die wichtigen Orte im Leben des Propheten: Mekka, Medina, Hira, Badr und mehr."
+        },
+        "breadcrumb": {
+            "home": "Startseite"
+        },
+        "hero": {
+            "title": "Sira-Karte",
+            "description": "Erkunden Sie die heiligen Orte und Schauplätze bedeutender Ereignisse im Leben des Propheten ﷺ."
+        },
+        "info": {
+            "sacred": {
+                "title": "Heilige Orte",
+                "description": "Die heiligsten Orte im Islam, darunter Mekka und Medina."
+            },
+            "hijrah": {
+                "title": "Hidschra-Route",
+                "description": "Wichtige Stationen auf der gesegneten Reise von Mekka nach Medina."
+            },
+            "battles": {
+                "title": "Schlachtfelder",
+                "description": "Orte bedeutender Schlachten wie Badr, Uhud und der Grabenkrieg."
+            }
+        }
+    },
+    "hadith": {
+        "metadata": {
+            "title": "Hadith-Sammlung - Weisheit des Propheten ﷺ",
+            "description": "Entdecken Sie die gesegneten Worte des Propheten. Moral, Barmherzigkeit, Geduld und mehr."
+        },
+        "hero": {
+            "title": "Hadith-Sammlung",
+            "description": "Erleuchtende Anleitung aus den Worten des Propheten ﷺ für unser tägliches Leben."
+        },
+        "search": "Hadith suchen...",
+        "allCategories": "Alle",
+        "insight": {
+            "learn": "Lernen",
+            "wisdom": "Weisheit",
+            "today": "Heute"
+        },
+        "insightSection": {
+            "title": "Lehren aus der Sira"
+        }
+    },
+    "kids": {
+        "metadata": {
+            "title": "Sira für Kinder - Das Leben unseres Propheten",
+            "description": "Vereinfachte und visuell reiche Geschichten aus dem Leben des Propheten für Kinder."
+        },
+        "hero": {
+            "title": "Lernen wir unseren Propheten kennen",
+            "description": "Lasst uns zusammen die schönen Geschichten unseres geliebten Propheten Muhammad ﷺ entdecken!"
+        },
+        "lessonLabel": "Wir haben gelernt, dass:",
+        "footer": "O Allah, mache uns zu Deinen Dienern mit schönem Charakter wie unser Prophet!"
+    },
+    "footer": {
+        "copyright": "© 2024 Sira. Alle Rechte vorbehalten.",
+        "sources": "Quellen"
+    },
+    "theme": {
+        "light": "Heller Modus",
+        "dark": "Dunkler Modus",
+        "system": "System"
+    },
+    "language": {
+        "select": "Sprache Wählen",
+        "tr": "Türkçe",
+        "en": "English",
+        "ar": "العربية",
+        "fr": "Français",
+        "de": "Deutsch"
+    }
+}

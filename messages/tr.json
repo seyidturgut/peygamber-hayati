@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "title": "Hz. Muhammed'in (s.a.v.) Hayatı",
+    "description": "Peygamber Efendimiz Hz. Muhammed'in (s.a.v.) hayatını keşfedin - sinematik ve etkileşimli bir deneyim"
+  },
+  "navigation": {
+    "home": "Ana Sayfa",
+    "journey": "Yolculuk",
+    "map": "Harita",
+    "scenes": "Sahneler",
+    "hadith": "Hadisler",
+    "values": "Değerler",
+    "kids": "Çocuklar",
+    "about": "Hakkında",
+    "contact": "İletişim"
+  },
+  "home": {
+    "hero": {
+      "title": "Siyer-i Nebi",
+      "subtitle": "Hz. Muhammed'in (s.a.v.) Hayatı",
+      "description": "Peygamber Efendimizin nurlu hayatını keşfedin. Mekke'den Medine'ye, ilk vahiyden veda hutbesine kadar bu kutlu yolculuğa çıkın.",
+      "cta": "Yolculuğa Başla"
+    },
+    "sections": {
+      "journey": {
+        "title": "Zaman Çizelgesi",
+        "description": "Hayatındaki önemli dönüm noktalarını keşfedin"
+      },
+      "map": {
+        "title": "Kutsal Topraklar",
+        "description": "Mekke, Medine ve önemli mekanlar"
+      },
+      "values": {
+        "title": "Ahlak ve Değerler",
+        "description": "O'nun örnek ahlakından dersler"
+      }
+    }
+  },
+  "journey": {
+    "metadata": {
+      "title": "Peygamber Efendimizin Hayatı - Siyer Yolculuğu",
+      "description": "Hz. Muhammed'in (s.a.v.) doğumundan vefatına kadar mübarek hayatının tüm dönemlerini keşfedin."
+    },
+    "hero": {
+      "title": "Siyer Yolculuğu",
+      "subtitle": "Alemlere Rahmet'in Nurlu Hayatı",
+      "scrollHint": "Yolculuğa başlamak için kaydırın"
+    },
+    "actions": {
+      "readMore": "Detaylı Oku",
+      "relatedHadith": "İlgili Hadisler",
+      "relatedVerses": "İlgili Ayetler"
+    },
+    "timelineNav": {
+      "title": "Dönemler"
+    },
+    "stages": {
+      "birth": {
+        "id": "birth",
+        "year": "570",
+        "title": "Doğumu ve Çocukluğu",
+        "period": "Fil Yılı - 576",
+        "summary": "Peygamber Efendimiz (s.a.v.), Fil Yılı olarak bilinen 570 yılında, Rebîülevvel ayının 12. gecesi Mekke'de dünyaya geldi. Doğduğu gece odayı nur kapladı. Babası Abdullah, O doğmadan vefat etmişti. Süt annesi Halime'nin yanında çölde geçirdiği yıllar, O'nun saf fıtratının korunmasına vesile oldu.",
+        "wisdomHighlights": [
+          "Yetim olarak doğması, O'nu her türlü insanın haline vakıf kıldı",
+          "Çöl hayatı, sade ve temiz bir yaşamın temellerini attı",
+          "Halime annemizin bereket şahitlikleri, O'nun mübarekliğinin ilk işaretleriydi"
+        ],
+        "modernTakeaways": [
+          "Zorluklarla başlayan bir hayat, büyük başarıların habercisi olabilir",
+          "Çocuklukta kazanılan değerler, ömür boyu rehberlik eder",
+          "Doğa ile iç içe yaşam, ruhu arındırır"
+        ],
+        "backgroundVariant": "night"
+      },
+      "youth": {
+        "id": "youth",
+        "year": "595",
+        "title": "Gençlik ve 'Emin' Oluşu",
+        "period": "576 - 610",
+        "summary": "Gençlik yıllarında ticaretle uğraşan Hz. Muhammed (s.a.v.), dürüstlüğü ve güvenilirliği ile tanındı. Mekkeliler O'na 'el-Emin' (güvenilir) lakabını verdiler. Kabe'nin tamiri sırasında Hacerü'l-Esved anlaşmazlığını hikmetle çözdü. Hz. Hatice validemizle evlenerek mutlu bir aile hayatı kurdu.",
+        "wisdomHighlights": [
+          "Dürüstlük ve güvenilirlik, en büyük sermayedir",
+          "Ticarette ahlak, başarının anahtarıdır",
+          "Arabuluculuk ve hikmet, toplumsal barışı sağlar"
+        ],
+        "modernTakeaways": [
+          "İş hayatında dürüstlük, kalıcı başarı getirir",
+          "Güven inşa etmek zaman alır ama bir anda kaybedilebilir",
+          "Çatışmaları çözerken herkesin kazanacağı yollar aramak gerekir"
+        ],
+        "backgroundVariant": "desert"
+      },
+      "revelation": {
+        "id": "revelation",
+        "year": "610",
+        "title": "İlk Vahiy ve Hira",
+        "period": "610",
+        "summary": "Kırk yaşına geldiğinde, Hira Mağarası'nda tefekkür ve ibadetle meşgul olan Peygamberimiz'e Cebrail (a.s.) ilk vahyi getirdi. 'Oku!' emriyle başlayan bu mübarek an, insanlık tarihinin dönüm noktasıydı. İlk iman edenler Hz. Hatice, Hz. Ali, Hz. Ebubekir ve Zeyd b. Harise oldu.",
+        "wisdomHighlights": [
+          "Tefekkür ve inziva, kalbi hakikate hazırlar",
+          "İlim, İslam'ın ilk emridir",
+          "Aile ve yakın çevre, davanın ilk destekçileridir"
+        ],
+        "modernTakeaways": [
+          "Sessizlik ve düşünce anları, büyük fikirlerin doğduğu zamanlardır",
+          "Okumak ve öğrenmek, hayat boyu sürmesi gereken bir yolculuktur",
+          "İnandığımız değerleri önce ailemizle paylaşmalıyız"
+        ],
+        "backgroundVariant": "night"
+      },
+      "makkahDawah": {
+        "id": "makkahDawah",
+        "year": "613",
+        "title": "Mekke Dönemi Daveti",
+        "period": "610 - 622",
+        "summary": "Üç yıl gizli davetten sonra açık tebliğ başladı. Mekke'nin ileri gelenleri bu davete şiddetle karşı çıktı. Müslümanlara boykot uygulandı, işkenceler yapıldı. Bilal-i Habeşi, Ammar b. Yasir ve ailesi gibi ilk Müslümanlar büyük sıkıntılara göğüs gerdi. Taif yolculuğu ve İsra-Miraç mucizesi bu dönemde yaşandı.",
+        "wisdomHighlights": [
+          "Hak yolda sabır, zaferin anahtarıdır",
+          "Zulme boyun eğmeden, şiddete şiddetle karşılık vermeden direnmek büyüklüktür",
+          "En zor anlarda bile ümit kesmemek, imanın gereğidir"
+        ],
+        "modernTakeaways": [
+          "Doğru bildiğimiz yolda zorluklara hazır olmalıyız",
+          "Toplumsal baskılara karşı karakterli duruş sergilemek önemlidir",
+          "Başarısızlık gibi görünen anlar, yeni kapıların açılmasına vesile olabilir"
+        ],
+        "backgroundVariant": "desert"
+      },
+      "hijrahPrep": {
+        "id": "hijrahPrep",
+        "year": "621",
+        "title": "Hicret Hazırlıkları",
+        "period": "621 - 622",
+        "summary": "Akabe biatları ile Medineli Müslümanlar, Peygamberimiz'i şehirlerine davet etti. Mekke'de hayat çekilmez hale gelince, sahabiler grup grup Medine'ye hicret etmeye başladı. Kureyş'in suikast planı üzerine, Hz. Ebubekir ile birlikte hicret kararı alındı.",
+        "wisdomHighlights": [
+          "Stratejik planlama, başarının yarısıdır",
+          "Doğru zamanda doğru adımı atmak önemlidir",
+          "Yeni başlangıçlar için fedakarlık gerekir"
+        ],
+        "modernTakeaways": [
+          "Büyük hedefler, detaylı planlama gerektirir",
+          "Bazen bulunduğumuz yeri terk etmek, ilerlemek için gereklidir",
+          "Değişime uyum sağlama kapasitesi, başarının önemli bir unsurudur"
+        ],
+        "backgroundVariant": "night"
+      },
+      "hijrah": {
+        "id": "hijrah",
+        "year": "622",
+        "title": "Hicret Yolculuğu",
+        "period": "622",
+        "summary": "Hz. Ebubekir ile birlikte Sevr Mağarası'nda üç gün gizlendikten sonra Medine'ye doğru yola çıktılar. 'Üzülme, Allah bizimle beraberdir' ayeti bu yolculukta indi. Kuba'da ilk mescit inşa edildi. Medine'ye varışta büyük bir coşkuyla karşılandılar.",
+        "wisdomHighlights": [
+          "Allah'a tevekkül, en büyük güç kaynağıdır",
+          "Dostluk ve sadakat, en zor zamanlarda belli olur",
+          "Her son, yeni bir başlangıcın habercisidir"
+        ],
+        "modernTakeaways": [
+          "Zor zamanlarda yanımızda olan dostların değerini bilmeliyiz",
+          "Allah'a güvenmek, elimizden geleni yapmamayı gerektirmez",
+          "Göç ve değişim, yeni fırsatların kapısını açar"
+        ],
+        "backgroundVariant": "desert"
+      },
+      "madinah": {
+        "id": "madinah",
+        "year": "623",
+        "title": "Medine Dönemi",
+        "period": "622 - 632",
+        "summary": "Medine'de İslam devleti kuruldu. Muhacir ve Ensar kardeş ilan edildi. Mescid-i Nebevi inşa edildi. Medine Vesikası ile farklı din ve kabileler arasında toplumsal sözleşme yapıldı. Ezan meşru kılındı. Oruç, zekat ve hac farz kılındı. İslam toplumu şekillendi.",
+        "wisdomHighlights": [
+          "Kardeşlik, kan bağından öte gönül bağıdır",
+          "Farklılıklar zenginliktir, birlikte yaşama sanatı öğrenilmelidir",
+          "Kurumsallaşma, kalıcılığın temelidir"
+        ],
+        "modernTakeaways": [
+          "Toplumsal dayanışma, güçlü toplumların temelidir",
+          "Farklı inançlara saygı, barış ortamının garantisidir",
+          "Ortak değerler etrafında birleşmek, başarının anahtarıdır"
+        ],
+        "backgroundVariant": "medina"
+      },
+      "battles": {
+        "id": "battles",
+        "year": "624",
+        "title": "Önemli Gazveler",
+        "period": "624 - 627",
+        "summary": "Bedir Savaşı'nda 313 kişilik İslam ordusu, bin kişilik Kureyş ordusunu yendi. Uhud'da yaşanan geçici başarısızlık, sabır ve itaatin önemini öğretti. Hendek Savaşı'nda savunma stratejisi uygulandı. Bu dönemde alınan dersler, İslam toplumunun olgunlaşmasını sağladı.",
+        "wisdomHighlights": [
+          "Az sayı, çok iman her zaman galip gelir",
+          "Başarısızlıklar, en büyük öğretmenlerdir",
+          "Strateji ve istişare, zaferin anahtarlarıdır"
+        ],
+        "modernTakeaways": [
+          "Sayısal azlık, moral üstünlüğüyle aşılabilir",
+          "Hatalardan ders almak, tekrarını önler",
+          "Takım çalışması ve danışma, doğru kararlara götürür"
+        ],
+        "backgroundVariant": "golden"
+      },
+      "farewell": {
+        "id": "farewell",
+        "year": "632",
+        "title": "Veda Haccı ve Veda Hutbesi",
+        "period": "632",
+        "summary": "Hicretin 10. yılında yüz binden fazla Müslümanla birlikte hac yapan Peygamberimiz, Arafat'ta tarihi Veda Hutbesi'ni irad etti. İnsan hakları, kadın hakları, ırk eşitliği gibi evrensel ilkeler ilan edildi. 'Bugün dininizi kemale erdirdim' ayeti bu günde indi. Üç ay sonra Peygamberimiz vefat etti.",
+        "wisdomHighlights": [
+          "Tüm insanlar eşittir, üstünlük yalnızca takvadadır",
+          "Kadınlara iyi davranın, onlar sizin emanetinizdir",
+          "Size iki şey bırakıyorum: Kitap ve Sünnet"
+        ],
+        "modernTakeaways": [
+          "İnsan hakları, dinin temel öğretilerindendir",
+          "Irk, dil, renk ayrımı İslam'da yoktur",
+          "Her son, aslında yeni nesillere miras bırakılan değerlerle yaşar"
+        ],
+        "backgroundVariant": "golden"
+      }
+    }
+  },
+  "map": {
+    "metadata": {
+      "title": "Siyer Haritası - Hz. Muhammed'in Hayatındaki Kutsal Mekanlar",
+      "description": "Peygamber Efendimizin hayatındaki önemli mekanları keşfedin: Mekke, Medine, Hira, Bedir ve daha fazlası."
+    },
+    "breadcrumb": {
+      "home": "Ana Sayfa"
+    },
+    "hero": {
+      "title": "Siyer Haritası",
+      "description": "Peygamber Efendimizin hayatındaki kutsal mekanları ve önemli olayların yaşandığı yerleri keşfedin."
+    },
+    "info": {
+      "sacred": {
+        "title": "Kutsal Mekanlar",
+        "description": "Mekke ve Medine başta olmak üzere İslam'ın en kutsal mekanları."
+      },
+      "hijrah": {
+        "title": "Hicret Güzergahı",
+        "description": "Mekke'den Medine'ye uzanan kutlu yolculuğun önemli durakları."
+      },
+      "battles": {
+        "title": "Gazve Alanları",
+        "description": "Bedir, Uhud ve Hendek gibi önemli savaşların yaşandığı mekanlar."
+      }
+    }
+  },
+  "hadith": {
+    "metadata": {
+      "title": "Hadis-i Şerifler - Peygamberimizden Öğütler",
+      "description": "Peygamber Efendimizin mübarek hadislerini keşfedin. Ahlak, merhamet, sabır ve daha fazlası."
+    },
+    "hero": {
+      "title": "Hadis-i Şerifler",
+      "description": "Peygamber Efendimizin sözlerinden hayatımıza ışık tutan öğütler."
+    },
+    "search": "Hadis ara...",
+    "allCategories": "Tümü",
+    "insight": {
+      "learn": "Öğren",
+      "wisdom": "Hikmet",
+      "today": "Bugün"
+    },
+    "insightSection": {
+      "title": "Siyer'den Dersler"
+    }
+  },
+  "kids": {
+    "metadata": {
+      "title": "Çocuklar İçin Siyer - Peygamberimizin Hayatı",
+      "description": "Çocuklar için basitleştirilmiş ve görsece zengin Peygamber Efendimizin hayat hikayeleri."
+    },
+    "hero": {
+      "title": "Peygamberimizi Tanıyalım",
+      "description": "Sevgili Peygamberimiz Hz. Muhammed'in güzel hikayelerini birlikte keşfedelim!"
+    },
+    "lessonLabel": "Öğrendik ki:",
+    "footer": "Allah'ım, bizi Peygamberimize benzeyen güzel ahlaklı kullarından eyle!"
+  },
+  "footer": {
+    "copyright": "© 2024 Siyer-i Nebi. Tüm hakları saklıdır.",
+    "sources": "Kaynaklar"
+  },
+  "theme": {
+    "light": "Açık Tema",
+    "dark": "Koyu Tema",
+    "system": "Sistem"
+  },
+  "language": {
+    "select": "Dil Seçin",
+    "tr": "Türkçe",
+    "en": "English",
+    "ar": "العربية",
+    "fr": "Français",
+    "de": "Deutsch"
+  }
+}

@@ -1,0 +1,298 @@
+{
+    "metadata": {
+        "title": "The Life of Prophet Muhammad ﷺ",
+        "description": "Discover the life of Prophet Muhammad ﷺ - a cinematic and interactive experience"
+    },
+    "navigation": {
+        "home": "Home",
+        "journey": "Journey",
+        "map": "Map",
+        "scenes": "Scenes",
+        "hadith": "Hadith",
+        "values": "Values",
+        "kids": "Kids",
+        "about": "About",
+        "contact": "Contact"
+    },
+    "home": {
+        "hero": {
+            "title": "Seerah",
+            "subtitle": "The Life of Prophet Muhammad ﷺ",
+            "description": "Discover the blessed life of the Prophet. From Makkah to Madinah, from the first revelation to the farewell sermon, embark on this sacred journey.",
+            "cta": "Begin Journey"
+        },
+        "sections": {
+            "journey": {
+                "title": "Timeline",
+                "description": "Discover the key milestones of his life"
+            },
+            "map": {
+                "title": "Sacred Lands",
+                "description": "Makkah, Madinah and important locations"
+            },
+            "values": {
+                "title": "Morals & Values",
+                "description": "Lessons from his exemplary character"
+            }
+        }
+    },
+    "journey": {
+        "metadata": {
+            "title": "The Life of Prophet Muhammad ﷺ - Seerah Journey",
+            "description": "Discover all periods of the blessed life of Prophet Muhammad ﷺ from birth to farewell."
+        },
+        "hero": {
+            "title": "Seerah Journey",
+            "subtitle": "The Blessed Life of Mercy to All Worlds",
+            "scrollHint": "Scroll to begin the journey"
+        },
+        "actions": {
+            "readMore": "Read More",
+            "relatedHadith": "Related Hadith",
+            "relatedVerses": "Related Verses"
+        },
+        "timelineNav": {
+            "title": "Periods"
+        },
+        "stages": {
+            "birth": {
+                "id": "birth",
+                "year": "570",
+                "title": "Birth & Early Childhood",
+                "period": "Year of the Elephant - 576",
+                "summary": "Prophet Muhammad ﷺ was born in Makkah in the Year of the Elephant (570 CE), on the 12th night of Rabi' al-Awwal. A light filled the room when he was born. His father Abdullah had passed away before his birth. The years spent in the desert with his wet nurse Halimah helped preserve his pure nature.",
+                "wisdomHighlights": [
+                    "Being born an orphan made him understand all conditions of people",
+                    "Desert life laid the foundations of a simple and pure lifestyle",
+                    "The blessings witnessed by Halimah were the first signs of his blessed nature"
+                ],
+                "modernTakeaways": [
+                    "A life that begins with challenges can herald great achievements",
+                    "Values gained in childhood guide us throughout life",
+                    "Living close to nature purifies the soul"
+                ],
+                "backgroundVariant": "night"
+            },
+            "youth": {
+                "id": "youth",
+                "year": "595",
+                "title": "Youth & Being 'Al-Amin'",
+                "period": "576 - 610",
+                "summary": "Prophet Muhammad ﷺ was known for his honesty and trustworthiness during his youth as a trader. The people of Makkah gave him the title 'Al-Amin' (The Trustworthy). He wisely resolved the dispute over the Black Stone during the reconstruction of the Ka'bah. He married Khadijah and established a happy family life.",
+                "wisdomHighlights": [
+                    "Honesty and trustworthiness are the greatest capital",
+                    "Ethics in business is the key to success",
+                    "Mediation and wisdom ensure social peace"
+                ],
+                "modernTakeaways": [
+                    "Honesty in business brings lasting success",
+                    "Building trust takes time but can be lost in an instant",
+                    "Look for win-win solutions when resolving conflicts"
+                ],
+                "backgroundVariant": "desert"
+            },
+            "revelation": {
+                "id": "revelation",
+                "year": "610",
+                "title": "First Revelation in Hira",
+                "period": "610",
+                "summary": "At the age of forty, while engaged in contemplation and worship in the Cave of Hira, Angel Jibreel (Gabriel) brought the first revelation to the Prophet ﷺ. This blessed moment, beginning with the command 'Read!', was a turning point in human history. The first believers were Khadijah, Ali, Abu Bakr, and Zayd ibn Harithah.",
+                "wisdomHighlights": [
+                    "Contemplation and solitude prepare the heart for truth",
+                    "Knowledge is the first command of Islam",
+                    "Family and close circle are the first supporters of the cause"
+                ],
+                "modernTakeaways": [
+                    "Moments of silence and reflection are when great ideas are born",
+                    "Reading and learning should be a lifelong journey",
+                    "We should share our values with our family first"
+                ],
+                "backgroundVariant": "night"
+            },
+            "makkahDawah": {
+                "id": "makkahDawah",
+                "year": "613",
+                "title": "Makkan Da'wah Period",
+                "period": "610 - 622",
+                "summary": "After three years of secret invitation, public preaching began. The leaders of Makkah fiercely opposed this call. Muslims faced boycotts and torture. Early Muslims like Bilal al-Habashi, Ammar ibn Yasir and his family endured great hardships. The journey to Ta'if and the miracle of Isra and Mi'raj occurred during this period.",
+                "wisdomHighlights": [
+                    "Patience on the path of truth is the key to victory",
+                    "Resisting oppression without responding with violence is greatness",
+                    "Never losing hope even in the hardest times is a requirement of faith"
+                ],
+                "modernTakeaways": [
+                    "We must be ready for difficulties on the path we believe is right",
+                    "Standing with character against social pressure is important",
+                    "Moments that seem like failure can lead to new doors opening"
+                ],
+                "backgroundVariant": "desert"
+            },
+            "hijrahPrep": {
+                "id": "hijrahPrep",
+                "year": "621",
+                "title": "Preparations for Hijrah",
+                "period": "621 - 622",
+                "summary": "Through the Aqabah pledges, the Muslims of Madinah invited the Prophet ﷺ to their city. As life in Makkah became unbearable, the companions began migrating to Madinah in groups. When the Quraysh planned an assassination, the decision to migrate with Abu Bakr was made.",
+                "wisdomHighlights": [
+                    "Strategic planning is half of success",
+                    "Taking the right step at the right time is important",
+                    "Sacrifice is required for new beginnings"
+                ],
+                "modernTakeaways": [
+                    "Big goals require detailed planning",
+                    "Sometimes leaving where we are is necessary to progress",
+                    "Adaptability to change is an important element of success"
+                ],
+                "backgroundVariant": "night"
+            },
+            "hijrah": {
+                "id": "hijrah",
+                "year": "622",
+                "title": "The Journey of Hijrah",
+                "period": "622",
+                "summary": "After hiding in the Cave of Thawr for three days with Abu Bakr, they set out for Madinah. The verse 'Do not grieve, Allah is with us' was revealed during this journey. The first mosque was built in Quba. They were greeted with great joy upon arriving in Madinah.",
+                "wisdomHighlights": [
+                    "Trust in Allah is the greatest source of strength",
+                    "Friendship and loyalty are revealed in the hardest times",
+                    "Every ending is a harbinger of a new beginning"
+                ],
+                "modernTakeaways": [
+                    "We should appreciate friends who stand by us in difficult times",
+                    "Trusting in Allah does not mean not doing our best",
+                    "Migration and change open the door to new opportunities"
+                ],
+                "backgroundVariant": "desert"
+            },
+            "madinah": {
+                "id": "madinah",
+                "year": "623",
+                "title": "The Madinan Period",
+                "period": "622 - 632",
+                "summary": "The Islamic state was established in Madinah. The Muhajirun and Ansar were declared brothers. The Prophet's Mosque (Masjid an-Nabawi) was built. The Constitution of Madinah established a social contract between different religions and tribes. The Adhan was legislated. Fasting, Zakat, and Hajj were made obligatory. The Islamic community took shape.",
+                "wisdomHighlights": [
+                    "Brotherhood is a bond of hearts beyond blood ties",
+                    "Diversity is richness; the art of coexistence must be learned",
+                    "Institutionalization is the foundation of permanence"
+                ],
+                "modernTakeaways": [
+                    "Social solidarity is the foundation of strong societies",
+                    "Respect for different beliefs is the guarantee of peace",
+                    "Uniting around common values is the key to success"
+                ],
+                "backgroundVariant": "medina"
+            },
+            "battles": {
+                "id": "battles",
+                "year": "624",
+                "title": "Major Battles",
+                "period": "624 - 627",
+                "summary": "In the Battle of Badr, an Islamic army of 313 defeated the Quraysh army of 1,000. The temporary setback at Uhud taught the importance of patience and obedience. A defensive strategy was employed in the Battle of the Trench. The lessons learned during this period helped mature the Islamic community.",
+                "wisdomHighlights": [
+                    "Small numbers with strong faith always prevail",
+                    "Failures are the greatest teachers",
+                    "Strategy and consultation are keys to victory"
+                ],
+                "modernTakeaways": [
+                    "Numerical disadvantage can be overcome with moral superiority",
+                    "Learning from mistakes prevents their repetition",
+                    "Teamwork and consultation lead to right decisions"
+                ],
+                "backgroundVariant": "golden"
+            },
+            "farewell": {
+                "id": "farewell",
+                "year": "632",
+                "title": "Farewell Pilgrimage & Sermon",
+                "period": "632",
+                "summary": "In the 10th year after Hijrah, the Prophet ﷺ performed Hajj with over 100,000 Muslims and delivered the historic Farewell Sermon at Arafat. Universal principles such as human rights, women's rights, and racial equality were proclaimed. The verse 'Today I have perfected your religion for you' was revealed on this day. Three months later, the Prophet ﷺ passed away.",
+                "wisdomHighlights": [
+                    "All humans are equal; superiority is only in piety",
+                    "Treat women well; they are your trust",
+                    "I leave you two things: the Book and the Sunnah"
+                ],
+                "modernTakeaways": [
+                    "Human rights are fundamental teachings of the religion",
+                    "There is no discrimination of race, language, or color in Islam",
+                    "Every ending actually lives on through the values left to new generations"
+                ],
+                "backgroundVariant": "golden"
+            }
+        }
+    },
+    "map": {
+        "metadata": {
+            "title": "Seerah Map - Sacred Places in the Life of Prophet Muhammad ﷺ",
+            "description": "Discover the important locations in the life of the Prophet: Makkah, Madinah, Hira, Badr and more."
+        },
+        "breadcrumb": {
+            "home": "Home"
+        },
+        "hero": {
+            "title": "Seerah Map",
+            "description": "Explore the sacred places and locations of significant events in the life of the Prophet ﷺ."
+        },
+        "info": {
+            "sacred": {
+                "title": "Sacred Places",
+                "description": "The holiest places in Islam, including Makkah and Madinah."
+            },
+            "hijrah": {
+                "title": "Hijrah Route",
+                "description": "Important stops along the blessed journey from Makkah to Madinah."
+            },
+            "battles": {
+                "title": "Battle Sites",
+                "description": "Locations of significant battles like Badr, Uhud, and the Trench."
+            }
+        }
+    },
+    "hadith": {
+        "metadata": {
+            "title": "Hadith Collection - Wisdom from the Prophet ﷺ",
+            "description": "Discover the blessed sayings of the Prophet. Morality, mercy, patience and more."
+        },
+        "hero": {
+            "title": "Hadith Collection",
+            "description": "Enlightening guidance from the words of the Prophet ﷺ for our daily lives."
+        },
+        "search": "Search hadith...",
+        "allCategories": "All",
+        "insight": {
+            "learn": "Learn",
+            "wisdom": "Wisdom",
+            "today": "Today"
+        },
+        "insightSection": {
+            "title": "Lessons from the Seerah"
+        }
+    },
+    "kids": {
+        "metadata": {
+            "title": "Seerah for Kids - The Life of Our Prophet",
+            "description": "Simplified and visually rich stories from the life of the Prophet for children."
+        },
+        "hero": {
+            "title": "Let's Learn About Our Prophet",
+            "description": "Let's discover the beautiful stories of our beloved Prophet Muhammad ﷺ together!"
+        },
+        "lessonLabel": "We learned that:",
+        "footer": "O Allah, make us among Your servants with beautiful character like our Prophet!"
+    },
+    "footer": {
+        "copyright": "© 2024 Seerah. All rights reserved.",
+        "sources": "Sources"
+    },
+    "theme": {
+        "light": "Light Mode",
+        "dark": "Dark Mode",
+        "system": "System"
+    },
+    "language": {
+        "select": "Select Language",
+        "tr": "Türkçe",
+        "en": "English",
+        "ar": "العربية",
+        "fr": "Français",
+        "de": "Deutsch"
+    }
+}
